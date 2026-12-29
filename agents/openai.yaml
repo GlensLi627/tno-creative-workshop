@@ -1,0 +1,4 @@
+interface:
+  display_name: "TNO 文案工坊"
+  short_description: "据路线与玩家视角写作，核对人物、事件分支和本地化，保留已认可的原文"
+  default_prompt: "用 $tno-writing 按我给的材料和要求完成文案，保留指定内容，先在对话中给我过目。"

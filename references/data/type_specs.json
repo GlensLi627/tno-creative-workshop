@@ -1,0 +1,1129 @@
+{
+  "types": {
+    "event_title": {
+      "label": "事件标题",
+      "executable": [
+        4,
+        8
+      ],
+      "relaxed": null,
+      "hard": [
+        2,
+        20
+      ],
+      "paragraphs": [
+        1,
+        1
+      ],
+      "title_like": true,
+      "voice": "名词或主谓短语，单行，无句末标点；不写日期、不用书名号",
+      "notes": [
+        "语料 p50=5、p90=10；4–8 字为最佳区间",
+        "标题要能让人记住冲突双方或一个具体意象"
+      ],
+      "exemplar_types": [
+        "event_title",
+        "focus_name"
+      ],
+      "category_filter": [
+        "event_title"
+      ],
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "title"
+        ],
+        "properties": {
+          "title": {
+            "type": "string"
+          }
+        }
+      },
+      "template": "{\"title\": \"标题\"}"
+    },
+    "event_desc": {
+      "label": "事件描述",
+      "executable": [
+        350,
+        550
+      ],
+      "relaxed": [
+        300,
+        620
+      ],
+      "hard": [
+        120,
+        900
+      ],
+      "paragraphs": [
+        3,
+        6
+      ],
+      "title_like": false,
+      "voice": "依发声者选择场景、公文、报道或其他适用叙述。允许转述、动作、对白或沉默。",
+      "notes": [
+        "语料 p50=436、p90=620，95.8% 多段",
+        "62.3% 含直接引语，仅供观察。",
+        "不接受空泛升华与道德总结"
+      ],
+      "exemplar_types": [
+        "event_desc",
+        "desc"
+      ],
+      "category_filter": [
+        "event_desc",
+        "desc"
+      ],
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "title",
+          "desc",
+          "options"
+        ],
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "desc": {
+            "type": "string"
+          },
+          "options": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "template": "{\"title\": \"标题\", \"desc\": \"正文，段落用 \\\\n\\\\n 分隔\", \"options\": [\"选项1\", \"选项2\"]}"
+    },
+    "event_option": {
+      "label": "事件选项",
+      "executable": [
+        8,
+        24
+      ],
+      "relaxed": null,
+      "hard": [
+        1,
+        48
+      ],
+      "paragraphs": [
+        1,
+        1
+      ],
+      "title_like": false,
+      "voice": "口号/命令/引语；动词开头更佳；83.5% 有句末标点，14.1% 引号开头",
+      "notes": [
+        "语料 p50=12、p90=22",
+        "不把结果或代价写进选项（不要「——结果……」结算句）"
+      ],
+      "exemplar_types": [
+        "event_option",
+        "event_title"
+      ],
+      "category_filter": [
+        "event_option",
+        "event_title"
+      ],
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "text"
+        ],
+        "properties": {
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "template": "{\"text\": \"文本\"}"
+    },
+    "event_option_desc": {
+      "label": "选项长描述",
+      "executable": [
+        40,
+        300
+      ],
+      "relaxed": [
+        40,
+        800
+      ],
+      "hard": [
+        40,
+        800
+      ],
+      "paragraphs": [
+        1,
+        4
+      ],
+      "title_like": false,
+      "voice": "说明选项行为与后果，第三人称或祈使；不要机制数值",
+      "notes": [
+        "长 .d 文本按长文审查；多数选项无描述"
+      ],
+      "exemplar_types": [
+        "event_desc",
+        "desc"
+      ],
+      "category_filter": [
+        "event_desc",
+        "desc"
+      ],
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "text"
+        ],
+        "properties": {
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "template": "{\"text\": \"文本\"}"
+    },
+    "focus_name": {
+      "label": "国策名",
+      "executable": [
+        4,
+        8
+      ],
+      "relaxed": null,
+      "hard": [
+        2,
+        24
+      ],
+      "paragraphs": [
+        1,
+        1
+      ],
+      "title_like": true,
+      "voice": "名词短语，4–8 字；语料 4 字占 35%、6 字占 20%",
+      "notes": [
+        "不写动词长句，不用书名号"
+      ],
+      "exemplar_types": [
+        "event_title",
+        "focus_name"
+      ],
+      "category_filter": [
+        "event_title"
+      ],
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "name"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          }
+        }
+      },
+      "template": "{\"name\": \"名称\"}"
+    },
+    "focus_desc": {
+      "label": "国策描述",
+      "executable": [
+        150,
+        260
+      ],
+      "relaxed": [
+        100,
+        300
+      ],
+      "hard": [
+        40,
+        700
+      ],
+      "paragraphs": [
+        1,
+        3
+      ],
+      "title_like": false,
+      "voice": "从该机关或叙述者可知的处境写出行动理由。",
+      "notes": [
+        "语料 p50=191；75% 落在 150–450",
+        "不要机制数值与游戏黑话"
+      ],
+      "exemplar_types": [
+        "focus_desc",
+        "desc",
+        "event_desc"
+      ],
+      "category_filter": [
+        "desc",
+        "event_desc"
+      ],
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "name",
+          "desc"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "desc": {
+            "type": "string"
+          }
+        }
+      },
+      "template": "{\"name\": \"名称\", \"desc\": \"正文\"}"
+    },
+    "idea_name": {
+      "label": "民族精神名",
+      "executable": [
+        4,
+        8
+      ],
+      "relaxed": null,
+      "hard": [
+        2,
+        30
+      ],
+      "paragraphs": [
+        1,
+        1
+      ],
+      "title_like": true,
+      "voice": "名词短语，4–8 字；语料 p50=6、p90=10",
+      "notes": [
+        "可带国别气质，但不要生造术语"
+      ],
+      "exemplar_types": [
+        "event_title",
+        "focus_name",
+        "idea_name"
+      ],
+      "category_filter": [
+        "event_title"
+      ],
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "name"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          }
+        }
+      },
+      "template": "{\"name\": \"名称\"}"
+    },
+    "idea_desc": {
+      "label": "民族精神描述",
+      "executable": [
+        100,
+        200
+      ],
+      "relaxed": [
+        80,
+        238
+      ],
+      "hard": [
+        40,
+        400
+      ],
+      "paragraphs": [
+        1,
+        2
+      ],
+      "title_like": false,
+      "voice": "交代这一状况怎样影响当地政治或生活。",
+      "notes": [
+        "语料 p50=133，2 段以上占 39.2%"
+      ],
+      "exemplar_types": [
+        "idea_desc",
+        "desc",
+        "event_desc"
+      ],
+      "category_filter": [
+        "desc",
+        "event_desc"
+      ],
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "name",
+          "desc"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "desc": {
+            "type": "string"
+          }
+        }
+      },
+      "template": "{\"name\": \"名称\", \"desc\": \"正文\"}"
+    },
+    "party_name": {
+      "label": "政党名",
+      "executable": [
+        4,
+        12
+      ],
+      "relaxed": null,
+      "hard": [
+        2,
+        24
+      ],
+      "paragraphs": [
+        1,
+        1
+      ],
+      "title_like": true,
+      "voice": "中文名（原文名）格式；原文保留拉丁/德文",
+      "notes": [
+        "语料 p50=7"
+      ],
+      "exemplar_types": [
+        "party_name",
+        "title",
+        "event_title"
+      ],
+      "category_filter": [
+        "party_name",
+        "event_title"
+      ],
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "name",
+          "full_name"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "full_name": {
+            "type": "string"
+          }
+        }
+      },
+      "template": "{\"name\": \"名称\", \"full_name\": \"中文名(原文名)\"}"
+    },
+    "party_desc": {
+      "label": "政党介绍",
+      "executable": [
+        25,
+        260
+      ],
+      "relaxed": null,
+      "hard": [
+        20,
+        300
+      ],
+      "paragraphs": [
+        1,
+        6
+      ],
+      "title_like": false,
+      "voice": "政党简介体：党名＋原文＋14 短横线＋派系/立场；长格式 150–260 字，短格式 25–60 字",
+      "notes": [
+        "长格式首行「中文名(原文名)」，第二行 14 个短横线",
+        "对白率极低，保持干条目"
+      ],
+      "exemplar_types": [
+        "party_desc",
+        "desc"
+      ],
+      "category_filter": [
+        "party_desc",
+        "desc"
+      ],
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "name",
+          "full_name",
+          "desc"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "full_name": {
+            "type": "string"
+          },
+          "desc": {
+            "type": "string"
+          }
+        }
+      },
+      "template": "{\"name\": \"党名\", \"full_name\": \"党名(原文)\", \"desc\": \"长格式：头行\\\\n--------------\\\\n正文\"}"
+    },
+    "char_bio": {
+      "label": "领袖传记",
+      "executable": [
+        350,
+        600
+      ],
+      "relaxed": [
+        300,
+        650
+      ],
+      "hard": [
+        40,
+        600
+      ],
+      "paragraphs": [
+        2,
+        4
+      ],
+      "title_like": false,
+      "voice": "第三人称评传，以有据经历解释政治选择；不固定段落顺序，不强制意象、对白或隐忧收尾",
+      "notes": [
+        "人物事实须有来源，现实战后履历不自动适用于TNO；段落随内容转折"
+      ],
+      "exemplar_types": [
+        "char_bio",
+        "desc",
+        "event_desc"
+      ],
+      "category_filter": [
+        "desc",
+        "event_desc"
+      ],
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "name",
+          "desc"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "desc": {
+            "type": "string"
+          }
+        }
+      },
+      "template": "{\"name\": \"人物名\", \"desc\": \"正文\"}"
+    },
+    "news_desc": {
+      "label": "新闻/报道",
+      "executable": [
+        80,
+        500
+      ],
+      "relaxed": null,
+      "hard": [
+        80,
+        500
+      ],
+      "paragraphs": [
+        1,
+        6
+      ],
+      "title_like": false,
+      "voice": "只报道当时可核实和可公开的信息。日期、数字、引语有据再用。",
+      "notes": [
+        "语料 p50=16、p90=255；不要评论员升华"
+      ],
+      "exemplar_types": [
+        "news_desc",
+        "desc",
+        "event_desc"
+      ],
+      "category_filter": [
+        "desc",
+        "event_desc"
+      ],
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "headline",
+          "desc"
+        ],
+        "properties": {
+          "headline": {
+            "type": "string"
+          },
+          "desc": {
+            "type": "string"
+          }
+        }
+      },
+      "template": "{\"headline\": \"新闻标题\", \"desc\": \"正文\"}"
+    },
+    "tooltip": {
+      "label": "提示/旁注",
+      "executable": [
+        10,
+        40
+      ],
+      "relaxed": null,
+      "hard": [
+        2,
+        200
+      ],
+      "paragraphs": [
+        1,
+        1
+      ],
+      "title_like": false,
+      "voice": "机制说明或旁注；可用第二人称；允许 §/£/$（由 loc 层处理）",
+      "notes": [
+        "语料 p50=18",
+        "不要叙事化长句"
+      ],
+      "exemplar_types": [
+        "tooltip",
+        "desc"
+      ],
+      "category_filter": [
+        "tooltip",
+        "desc"
+      ],
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "text"
+        ],
+        "properties": {
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "template": "{\"text\": \"文本\"}"
+    },
+    "decision_name": {
+      "label": "决议名",
+      "executable": [
+        4,
+        10
+      ],
+      "relaxed": null,
+      "hard": [
+        2,
+        24
+      ],
+      "paragraphs": [
+        1,
+        1
+      ],
+      "title_like": true,
+      "voice": "名词/动宾短语，4–10 字；语料 p50=7",
+      "notes": [
+        "不要解释性长句"
+      ],
+      "exemplar_types": [
+        "event_title",
+        "focus_name"
+      ],
+      "category_filter": [
+        "event_title"
+      ],
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "name"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          }
+        }
+      },
+      "template": "{\"name\": \"名称\"}"
+    },
+    "decision_desc": {
+      "label": "决议描述",
+      "executable": [
+        40,
+        140
+      ],
+      "relaxed": null,
+      "hard": [
+        40,
+        140
+      ],
+      "paragraphs": [
+        1,
+        1
+      ],
+      "title_like": false,
+      "voice": "「现状 + 利害 + 可选行动」一段式；语料 p50=70、p90=155",
+      "notes": [
+        "不要机制数值"
+      ],
+      "exemplar_types": [
+        "desc",
+        "focus_desc"
+      ],
+      "category_filter": [
+        "desc"
+      ],
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "name",
+          "desc"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "desc": {
+            "type": "string"
+          }
+        }
+      },
+      "template": "{\"name\": \"名称\", \"desc\": \"正文\"}"
+    },
+    "superevent_name": {
+      "label": "超事件名",
+      "executable": [
+        2,
+        8
+      ],
+      "relaxed": null,
+      "hard": [
+        2,
+        20
+      ],
+      "paragraphs": [
+        1,
+        1
+      ],
+      "title_like": true,
+      "voice": "事件名，2–8 字，如「德国内战」「石油危机」",
+      "notes": [
+        "配套 subtitle 与 quote 使用"
+      ],
+      "exemplar_types": [
+        "event_title"
+      ],
+      "category_filter": [
+        "event_title"
+      ],
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "name"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          }
+        }
+      },
+      "template": "{\"name\": \"名称\"}"
+    },
+    "superevent_quote": {
+      "label": "超事件引言",
+      "executable": [
+        20,
+        70
+      ],
+      "relaxed": null,
+      "hard": [
+        20,
+        70
+      ],
+      "paragraphs": [
+        2,
+        4
+      ],
+      "title_like": false,
+      "voice": "诗句/讲话体：2–4 行 + 署名行 `- 作者`；100% 多行",
+      "notes": [
+        "署名行必须单独一行；不要现代名人"
+      ],
+      "exemplar_types": [
+        "event_desc",
+        "desc"
+      ],
+      "category_filter": [
+        "desc",
+        "event_desc"
+      ],
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "name",
+          "subtitle",
+          "quote"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "subtitle": {
+            "type": "string"
+          },
+          "quote": {
+            "type": "string"
+          }
+        }
+      },
+      "template": "{\"name\": \"名称\", \"subtitle\": \"副题\", \"quote\": \"第一行\\\\n第二行\\\\n- 作者\"}"
+    },
+    "cabinet_desc": {
+      "label": "内阁人物介绍",
+      "executable": [
+        200,
+        400
+      ],
+      "relaxed": null,
+      "hard": [
+        40,
+        600
+      ],
+      "paragraphs": [
+        2,
+        4
+      ],
+      "title_like": false,
+      "voice": "第三人称政治评传；有据生平与当前角色自然衔接，不强制同构段落",
+      "notes": [
+        "项目默认区间，不是TNO本体统计结论",
+        "只统计正文，称号建议4–5字",
+        "事实缺口不得用场景或模糊措辞填补"
+      ],
+      "exemplar_types": [
+        "cabinet_desc"
+      ],
+      "category_filter": null,
+      "output_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "epithet",
+          "body",
+          "claims"
+        ],
+        "properties": {
+          "epithet": {
+            "type": "string",
+            "minLength": 1
+          },
+          "body": {
+            "type": "string",
+            "minLength": 1
+          },
+          "claims": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "quote",
+                "fact_ids"
+              ],
+              "properties": {
+                "quote": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "fact_ids": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "template": "{\"epithet\": \"简明称号\", \"body\": \"正文第一段\\n\\n正文第二段\", \"claims\": [{\"quote\": \"事实片段\", \"fact_ids\": [\"f1\"]}]}"
+    },
+    "law_desc": {
+      "label": "国家法令",
+      "executable": [
+        150,
+        450
+      ],
+      "relaxed": null,
+      "hard": [
+        40,
+        900
+      ],
+      "paragraphs": [
+        1,
+        6
+      ],
+      "title_like": false,
+      "voice": "按所选视角写法条或制度概述，保留已给权限与程序，不补设生效条款。",
+      "notes": [
+        "项目默认区间，不宣称原版实证统计"
+      ],
+      "exemplar_types": [
+        "law_desc"
+      ],
+      "category_filter": [
+        "desc"
+      ],
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "name",
+          "desc"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "desc": {
+            "type": "string"
+          }
+        }
+      },
+      "template": "{\"name\": \"标题\", \"desc\": \"正文，段间真实空行\"}"
+    },
+    "ideology_desc": {
+      "label": "意识形态描述",
+      "executable": [
+        150,
+        350
+      ],
+      "relaxed": null,
+      "hard": [
+        40,
+        900
+      ],
+      "paragraphs": [
+        1,
+        3
+      ],
+      "title_like": false,
+      "voice": "按视角交代思想来源、社会基础或内部争议，区分理论自称与实际政策。",
+      "notes": [
+        "项目默认区间，不宣称原版实证统计"
+      ],
+      "exemplar_types": [
+        "ideology_desc"
+      ],
+      "category_filter": [
+        "desc"
+      ],
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "name",
+          "desc"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "desc": {
+            "type": "string"
+          }
+        }
+      },
+      "template": "{\"name\": \"标题\", \"desc\": \"正文，段间真实空行\"}"
+    },
+    "propaganda_desc": {
+      "label": "宗教宣传文本",
+      "executable": [
+        100,
+        300
+      ],
+      "relaxed": null,
+      "hard": [
+        40,
+        900
+      ],
+      "paragraphs": [
+        1,
+        3
+      ],
+      "title_like": false,
+      "voice": "宗教宣传按信仰传统、发声者和受众取调。世俗文告另选 public。",
+      "notes": [
+        "项目默认区间，不宣称原版实证统计"
+      ],
+      "exemplar_types": [
+        "propaganda_desc"
+      ],
+      "category_filter": [
+        "desc"
+      ],
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "name",
+          "desc"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "desc": {
+            "type": "string"
+          }
+        }
+      },
+      "template": "{\"name\": \"标题\", \"desc\": \"正文，段间真实空行\"}"
+    }
+  },
+  "audit_rules": {
+    "event_title": {
+      "min": 2,
+      "max": 20,
+      "paras_min": 1,
+      "paras_max": 1,
+      "title_like": true,
+      "evidence": "category=event_title n=23904：p05=2 p50=5 p99=16 max=31；以“。”结尾仅 0.1%"
+    },
+    "event_desc": {
+      "min": 120,
+      "max": 900,
+      "paras_min": 2,
+      "paras_max": 25,
+      "title_like": false,
+      "evidence": "category=event_desc n=24342：p05=151 p50=436 p99=768 max=1075；95.8% 为多段（p50=4 段）"
+    },
+    "event_option": {
+      "min": 1,
+      "max": 48,
+      "paras_min": 1,
+      "paras_max": 2,
+      "title_like": false,
+      "evidence": "event_option 短选项 n=31228：p05=5 p50=12 p99=37；>100 字仅 39 条（长版请用 event_option_desc）"
+    },
+    "event_option_desc": {
+      "min": 40,
+      "max": 800,
+      "paras_min": 1,
+      "paras_max": 6,
+      "title_like": false,
+      "evidence": "event_desc(.d) n=7607：p05=39 p50=403 p99=761 max=1072（长 .d 文本按长文审查）"
+    },
+    "desc": {
+      "min": 40,
+      "max": 900,
+      "paras_min": 1,
+      "paras_max": 12,
+      "title_like": false,
+      "evidence": "category=desc n=29531：p05=17 p50=152 p99=549 max=931；>=80 字 n=21669（p05=93 p95=405）"
+    },
+    "focus_desc": {
+      "min": 40,
+      "max": 700,
+      "paras_min": 1,
+      "paras_max": 10,
+      "title_like": false,
+      "evidence": "desc>=80 n=21669 的 p05=93 p95=405；国策描述通常短于事件描述（按 desc 分布放宽下限）"
+    },
+    "focus_name": {
+      "min": 2,
+      "max": 24,
+      "paras_min": 1,
+      "paras_max": 1,
+      "title_like": true,
+      "evidence": "desc 类 <=24 字条目 n=2396：p05=5 p50=14 p99=24 max=24"
+    },
+    "idea_desc": {
+      "min": 40,
+      "max": 400,
+      "paras_min": 1,
+      "paras_max": 6,
+      "title_like": false,
+      "evidence": "idea+_desc n=372：p05=18 p50=106 p99=333 max=425；>=80 字 n=250（p95=284）"
+    },
+    "idea_name": {
+      "min": 2,
+      "max": 30,
+      "paras_min": 1,
+      "paras_max": 1,
+      "title_like": true,
+      "evidence": "民族精神短名分散在 idea/other 短文本：p50≈6（按 [2,30] 放宽）"
+    },
+    "party_desc": {
+      "min": 20,
+      "max": 300,
+      "paras_min": 1,
+      "paras_max": 6,
+      "title_like": false,
+      "evidence": "party_long n=3096：p05=18 p50=38 p99=126 max=303；>=80 字仅 167 条"
+    },
+    "char_bio": {
+      "min": 40,
+      "max": 600,
+      "paras_min": 1,
+      "paras_max": 8,
+      "title_like": false,
+      "evidence": "char_bio(含 bio) n=108：p05=4 p50=11 p95=208 p99=403 max=523（短名与长传并存，按宽区间）"
+    },
+    "news_desc": {
+      "min": 80,
+      "max": 500,
+      "paras_min": 1,
+      "paras_max": 6,
+      "title_like": false,
+      "evidence": "新闻类 n=2422：p05=6 p50=16 p90=255 p99=304 max=386"
+    },
+    "tooltip": {
+      "min": 2,
+      "max": 200,
+      "paras_min": 1,
+      "paras_max": 3,
+      "title_like": false,
+      "evidence": "tooltip n=12109：p05=7 p50=18 p99=196 max=677；>=80 字 n=870（p95=311）"
+    },
+    "name_short": {
+      "min": 2,
+      "max": 24,
+      "paras_min": 1,
+      "paras_max": 1,
+      "title_like": true,
+      "evidence": "人名/国名短文本：party_name p50=7、country_name p50=5、char_name p50=3"
+    },
+    "default": {
+      "min": 1,
+      "max": 1200,
+      "paras_min": 1,
+      "paras_max": 30,
+      "title_like": false,
+      "evidence": "未指定类型时仅做宽松兜底（other n=98747：p99=403 max=4636，长文请显式指定类型）"
+    },
+    "cabinet_desc": {
+      "min": 40,
+      "max": 600,
+      "paras_min": 2,
+      "paras_max": 4,
+      "title_like": false,
+      "evidence": "项目默认；API cabinet D0 仅统计正文"
+    },
+    "law_desc": {
+      "min": 40,
+      "max": 900,
+      "paras_min": 1,
+      "paras_max": 8,
+      "title_like": false,
+      "evidence": "项目默认"
+    },
+    "ideology_desc": {
+      "min": 40,
+      "max": 900,
+      "paras_min": 1,
+      "paras_max": 8,
+      "title_like": false,
+      "evidence": "项目默认"
+    },
+    "propaganda_desc": {
+      "min": 40,
+      "max": 900,
+      "paras_min": 1,
+      "paras_max": 8,
+      "title_like": false,
+      "evidence": "项目默认"
+    }
+  }
+}

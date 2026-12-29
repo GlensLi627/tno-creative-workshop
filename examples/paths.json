@@ -1,0 +1,55 @@
+{
+  "facts": {
+    "order": {
+      "text": "车站收到调车单。",
+      "source": "虚构练习/order",
+      "audience": [
+        "public"
+      ],
+      "status": "confirmed"
+    },
+    "rail": {
+      "text": "两节车厢调给抢修队。",
+      "source": "虚构练习/rail",
+      "audience": [
+        "public"
+      ],
+      "status": "confirmed"
+    },
+    "grain": {
+      "text": "粮车按原计划发车。",
+      "source": "虚构练习/grain",
+      "audience": [
+        "public"
+      ],
+      "status": "confirmed"
+    }
+  },
+  "events": {
+    "收到": {
+      "add": [
+        "order"
+      ]
+    },
+    "抢修": {
+      "add": [
+        "rail"
+      ]
+    },
+    "运粮": {
+      "add": [
+        "grain"
+      ]
+    }
+  },
+  "paths": {
+    "甲": [
+      "收到",
+      "抢修"
+    ],
+    "乙": [
+      "收到",
+      "运粮"
+    ]
+  }
+}

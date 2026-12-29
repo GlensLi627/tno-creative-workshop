@@ -1,0 +1,16 @@
+{
+  "files": {
+    "data/person_writing.json": {
+      "project_path": "protocol/person_writing.json",
+      "sha256": "c67ea61a4055425ab2c00cceda872db6814b17844e4f8c73cf12f463ddc27dd7"
+    },
+    "data/review_contract.json": {
+      "project_path": "protocol/review_contract.json",
+      "sha256": "6c4312f61f0248ac28d3d5c3ca8aa83f67e0aebc35152bef49267e10fb0ef0e4"
+    },
+    "data/type_specs.json": {
+      "project_path": "protocol/type_specs.json",
+      "sha256": "8d194876b7d3576cc6ff8a2ef8d32ce1be0590f79103f7f429c1e65fff1387cf"
+    }
+  }
+}

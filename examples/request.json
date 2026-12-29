@@ -1,0 +1,16 @@
+{
+  "brief": "保留首句，补出两种用途，不提前替玩家选。",
+  "items": [
+    {
+      "key": "demo.1.d",
+      "type": "event_desc",
+      "mode": "scene",
+      "basis": "fiction",
+      "goal": "同一组车厢，两批人都在等。",
+      "original": "调车单送到了。车站还在等回电。",
+      "lock": {
+        "prefix": "调车单送到了。"
+      }
+    }
+  ]
+}
