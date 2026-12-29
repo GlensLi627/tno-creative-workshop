@@ -1,4 +1,4 @@
 interface:
-  display_name: "TNO 文案工坊"
-  short_description: "据路线与玩家视角写作，核对人物、事件分支和本地化，保留已认可的原文"
-  default_prompt: "用 $tno-writing 按我给的材料和要求完成文案，保留指定内容，先在对话中给我过目。"
+  display_name: "TNO创作工坊"
+  short_description: "为 TNO 与子模组整理路线策划、中文文案和美工委托，交叉核验分支与交付物"
+  default_prompt: "用 $tno-writing 按我的委托选择策划、文案或美工流程，保留已定内容，交付可复核的成果。"
