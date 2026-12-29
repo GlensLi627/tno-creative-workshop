@@ -1,6 +1,6 @@
 # 美工工坊 · 从图槽到入库
 
-[返回总览](../README.md) · [换旗与精修](flags.md) · [送审与注册](delivery.md) · [调车单构图练习](station.md) · [委托模板](brief.md)
+[生产脚本与用法](production.md) · [CC0 材质库](materials/README.md) · [返回总览](../README.md) · [换旗与精修](flags.md) · [送审与注册](delivery.md) · [调车单构图练习](station.md) · [委托模板](brief.md)
 
 本手册整理自美工范式 3.4。公开版保留判断方法和制作顺序。底板、照片、旗样、游戏贴图和工程母版由使用者自行提供，内部编号不能跨项目套用。
 

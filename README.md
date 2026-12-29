@@ -1,6 +1,6 @@
 # TNO创作工坊
 
-**v0.2.0**　[策划](planning/README.md) · [文案](writing/README.md) · [美工](art/README.md) · [协作交接](HANDOFF.md) · [许可](LICENSE)
+**v0.3.0**　[策划](planning/README.md) · [文案](writing/README.md) · [美工](art/README.md) · [协作交接](HANDOFF.md) · [许可分区](LICENSING.md)
 
 为《钢铁雄心 IV》The New Order 与子模组创作者整理的中文工作手册、模板和离线工具。可以独立查阅一章，也可以让三位合作者围绕同一份决定各自开工。非官方项目。
 
@@ -9,6 +9,12 @@
 | **[策划](planning/README.md)** | 从提案、设定核对到阶段、机制、内容明细与实机验收 | [开发文件模板](planning/template.md) · [路线台账](planning/tracker.csv) |
 | **[文案](writing/README.md)** | 从人物立场、文体、分支知情范围到审读与本地化 | [审美与反套路](references/aesthetics.md) · [十个改稿案例](references/revisions.md) · [工具](writing/tools.md) |
 | **[美工](art/README.md)** | 从图槽、构图、换旗、材质和光源到头像、事件图与注册 | [委托单](art/brief.md) · [精修](art/flags.md) · [交付清单](art/manifest.csv) · [入库](art/delivery.md) |
+
+## 美工生产工具与素材库
+
+[从投影到交付](art/production.md) · [生产脚本](scripts/art) · [四组 CC0 材质](art/materials/README.md) · [文件摘要](art/materials/SHA256SUMS)
+
+新增 Photoshop 分层构图、做旧、横旗投影、残色复核、像素徽记检查和 DDS 导出。基础手册仍可独立阅读。美工扩展使用 Node.js 22+、Python 及 Pillow，只有分层制作需要 Photoshop。
 
 ## 同一张调车单，三个人怎么做
 
@@ -43,6 +49,6 @@ python -B scripts/continuity.py examples/paths.json --path 甲
 
 ## 公开范围
 
-脚本与测试采用 MIT，原创文档与练习采用 CC BY 4.0，详见[许可](LICENSE)。项目与游戏开发商及 TNO 制作组无官方隶属关系。仓库不附游戏文件、内部开发稿、照片库或工程母版。使用自有或获准使用的材料。
+程序代码采用 [MITNC-1.1](LICENSE) 源码可用许可（不属于 OSI 开源许可）。旧版 MIT 授权保留。原创文档与练习采用 CC BY 4.0，独立材质采用 CC0，详见[许可分区](LICENSING.md)。项目与游戏开发商及 TNO 制作组无官方隶属关系。仓库不附游戏文件、内部开发稿、照片库或工程母版。使用自有或获准使用的材料。
 
-贡献请用虚构例子说明问题与改法，运行两组测试。请勿提交真实委托、私人路径、账号资料、未公开剧情、无权分发的素材或含这些信息的快照。
+贡献请用虚构例子说明问题与改法，运行相关测试。请勿提交真实委托、私人路径、账号资料、未公开剧情、无权分发的素材或含这些信息的快照。

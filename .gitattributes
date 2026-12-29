@@ -1,2 +1,6 @@
 * text=auto eol=lf
 *.yml -text
+*.jpg -text
+*.png -text
+*.mtlx -text
+*.tres -text
