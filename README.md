@@ -1,5 +1,9 @@
 # TNO创作工坊
 
+<p align="center">
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3865863286"><img src="cover.png" width="320" alt="TNO创作工坊封面，点击前往 Steam 创意工坊"></a>
+</p>
+
 给《钢铁雄心 IV》TNO 子模组作者用的中文教程、模板和工具包。
 
 - **[策划](planning/README.md)**　路线设计、机制设计、[策划案模板](planning/template.md)和[路线台账](planning/tracker.csv)。
